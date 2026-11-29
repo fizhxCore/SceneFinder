@@ -2,13 +2,13 @@
  "accounts": {
   "xkdramapacks": {
    "lastOk": 0,
-   "lastTry": 1795771094079,
-   "fails": 8
+   "lastTry": 1795939827599,
+   "fails": 9
   },
   "taedae.scp": {
    "lastOk": 0,
-   "lastTry": 1795771094079,
-   "fails": 8
+   "lastTry": 1795939827599,
+   "fails": 9
   },
   "cdrmscp": {
    "lastOk": 1795854965569,
@@ -22,8 +22,8 @@
   },
   "kdscnepacks": {
    "lastOk": 1794814227252,
-   "lastTry": 1795771094079,
-   "fails": 4
+   "lastTry": 1795939827599,
+   "fails": 5
   },
   "luverclip": {
    "lastOk": 0,
@@ -52,13 +52,13 @@
   },
   "blvnscenes": {
    "lastOk": 1794814227252,
-   "lastTry": 1795683797206,
-   "fails": 3
+   "lastTry": 1795939827599,
+   "fails": 4
   },
   "baldy.scp": {
-   "lastOk": 1794814227252,
-   "lastTry": 1795683797206,
-   "fails": 3
+   "lastOk": 1795939827599,
+   "lastTry": 1795939827599,
+   "fails": 0
   },
   "h2hfiles": {
    "lastOk": 0,
@@ -72,13 +72,13 @@
   },
   "xkactorsscps": {
    "lastOk": 1794544518565,
-   "lastTry": 1795683797206,
-   "fails": 4
+   "lastTry": 1795939827599,
+   "fails": 5
   },
   "powascp": {
    "lastOk": 1795683797206,
-   "lastTry": 1795683797206,
-   "fails": 0
+   "lastTry": 1795939827599,
+   "fails": 1
   },
   "oasisadiespacks": {
    "lastOk": 1795854965569,
@@ -87,18 +87,18 @@
   },
   "mqclaepacks": {
    "lastOk": 1794731684633,
-   "lastTry": 1795683797206,
-   "fails": 4
+   "lastTry": 1795939827599,
+   "fails": 5
   },
   "h2hclips": {
    "lastOk": 1794731684633,
-   "lastTry": 1795683797206,
-   "fails": 4
+   "lastTry": 1795939827599,
+   "fails": 5
   },
   "seowclips": {
    "lastOk": 1795683797206,
-   "lastTry": 1795683797206,
-   "fails": 0
+   "lastTry": 1795939827599,
+   "fails": 1
   },
   "hrtscps": {
    "lastOk": 1795771094079,
