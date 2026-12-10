@@ -2,6 +2,9 @@ import { cookies } from "next/headers";
 import PasswordField from "../../components/PasswordField.jsx";
 import AdminDashboard from "../../components/AdminDashboard.jsx";
 import { ADMIN_COOKIE, verifyAdminToken } from "../../lib/adminSession.js";
+import { categoriesOf, summarizeAccounts } from "../../lib/accounts.js";
+import akun from "../../akun.json";
+import state from "../../data/state.json";
 
 export const metadata = { title: "Admin | Scene Finder", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -20,7 +23,7 @@ export default async function AdminPage({ searchParams }) {
   if (exp) {
     return (
       <main className="ad-main">
-        <AdminDashboard expiresAt={exp} />
+        <AdminDashboard expiresAt={exp} accounts={summarizeAccounts(akun, state.accounts)} categories={categoriesOf(akun)} />
       </main>
     );
   }
