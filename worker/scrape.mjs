@@ -10,6 +10,7 @@ import { buildFeed, normalizeSources } from "../lib/feed.js";
 import { QuotaError } from "../lib/rapidapi.js";
 import { fetchPostApify } from "../lib/apify.js";
 import { shortcodeFromUrl } from "../lib/instagram.js";
+import { cleanCategory, cleanUsername } from "../lib/accounts.js";
 import { buildProviders, createFetcher } from "../lib/providers.js";
 import { mergeFeeds, pruneFeed, isRemote, thumbPath, shouldWrite, pickAccountsByState, updateAccountState } from "../lib/archive.js";
 
@@ -76,9 +77,16 @@ async function main() {
   const addMode = Boolean(ADD_URL);
   if (addMode && !shortcodeFromUrl(ADD_URL)) throw new Error(`Link tidak dikenali: ${ADD_URL}`);
   if (addMode && !process.env.APIFY_TOKEN) log("peringatan: APIFY_TOKEN kosong, mengambil langsung dari Instagram (sering diblokir)");
+  // Dari halaman admin: ambil satu akun saja (tambah = ikut disimpan di akun.json oleh worker/akun.mjs, ambil = sekali jalan).
+  const oneMode = ["tambah", "ambil"].includes(String(process.env.ONLY_MODE || "").trim());
+  const oneUser = oneMode ? cleanUsername(process.env.ONLY_USER) : null;
+  if (oneMode && !oneUser) throw new Error(`Username tidak valid: ${process.env.ONLY_USER}`);
+  const one = oneUser
+    ? [{ username: oneUser, category: cleanCategory(process.env.ONLY_CATEGORY) || sources.accounts.find((a) => a.username.toLowerCase() === oneUser)?.category || "Lainnya" }]
+    : null;
   const providers = buildProviders(process.env);
   const useApi = providers.some((p) => p.api);
-  const accounts = addMode ? [] : useApi ? pickAccountsByState(sources.accounts, state, { limit: MAX_CALLS }) : sources.accounts;
+  const accounts = addMode ? [] : one ? one : useApi ? pickAccountsByState(sources.accounts, state, { limit: MAX_CALLS }) : sources.accounts;
   log(`sumber: ${providers.map((p) => p.name).join(" > ")}, ${accounts.length}/${sources.accounts.length} akun run ini`);
 
   const getAccount = createFetcher(providers, { onDead: (name, e) => log(`  ${name} dilewati: ${e.message}`) });
