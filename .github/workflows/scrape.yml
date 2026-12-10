@@ -25,6 +25,18 @@ on:
         description: "Opsional: link postingan Instagram yang mau ditambahkan (dari halaman admin)"
         required: false
         default: ""
+      mode:
+        description: "Dari admin: tambah | ambil | hapus (satu akun). Kosong = jalan biasa"
+        required: false
+        default: ""
+      username:
+        description: "Dari admin: username Instagram (untuk mode tambah/ambil/hapus)"
+        required: false
+        default: ""
+      category:
+        description: "Dari admin: kategori akun (untuk mode tambah)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -51,7 +63,15 @@ jobs:
           node-version: 20
       - name: Pasang dependensi
         run: npm install --no-audit --no-fund
+      - name: Kelola daftar akun (dari halaman admin)
+        if: ${{ inputs.mode != '' }}
+        env:
+          MODE: ${{ inputs.mode }}
+          ACC_USERNAME: ${{ inputs.username }}
+          ACC_CATEGORY: ${{ inputs.category }}
+        run: node worker/akun.mjs
       - name: Ambil data (RapidAPI / Apify)
+        if: ${{ inputs.mode != 'hapus' }}
         env:
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
           RAPIDAPI_HOST: ${{ vars.RAPIDAPI_HOST }}
@@ -66,6 +86,9 @@ jobs:
           SCRAPER_PROVIDER: ${{ vars.SCRAPER_PROVIDER }}
           THUMBS_DIR: ${{ vars.ASSETS_REPO != '' && 'assets/thumbs' || '' }}
           ADD_URL: ${{ inputs.url }}
+          ONLY_MODE: ${{ inputs.mode }}
+          ONLY_USER: ${{ inputs.username }}
+          ONLY_CATEGORY: ${{ inputs.category }}
           APIFY_POST_ACTOR: ${{ vars.APIFY_POST_ACTOR }}
           NO_GIT: "1"
         run: node worker/scrape.mjs
@@ -88,7 +111,7 @@ jobs:
         run: |
           git config user.name "${{ vars.COMMIT_NAME || 'scene-finder-bot' }}"
           git config user.email "${{ vars.COMMIT_EMAIL || 'scene-finder-bot@users.noreply.github.com' }}"
-          git add data public/thumbs
+          git add akun.json data public/thumbs
           if git diff --cached --quiet; then
             echo "tidak ada perubahan"
           else
