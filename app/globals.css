@@ -644,3 +644,24 @@ body::after { transform: translateZ(0); }
 .ad-empty { margin: 0 20px 12px; color: var(--muted); }
 .ad-card p.ad-ok { color: #0b3a30; }
 .ad-card p.ad-err { color: var(--ink); }
+
+/* admin: tab Akun */
+.ad-pre { display: flex; align-items: stretch; box-sizing: border-box; width: 100%; min-height: 48px; border: 2px solid #d3d3cf; border-radius: 16px; background: var(--white); overflow: hidden; }
+.ad-pre:focus-within { border-color: #1f8f78; box-shadow: 0 0 0 3px rgba(124, 205, 182, .5); }
+.ad-pre span { display: grid; place-items: center; width: 44px; background: var(--fog); font-weight: 700; }
+.ad-pre input { flex: 1; min-width: 0; padding: 0 14px; border: 0; outline: none; background: none; color: var(--ink); font: inherit; font-size: 16px; }
+.ad-gap { margin-top: 14px; }
+select.ad-input { appearance: none; -webkit-appearance: none; }
+.ad-ghost { border: 2px solid var(--ink); background: var(--white); color: var(--ink); }
+.ad-hint { margin: 12px 0 0 !important; font-size: 12px !important; line-height: 1.5 !important; color: var(--muted) !important; }
+.ad-acchead { display: flex; align-items: baseline; justify-content: space-between; margin: 6px 20px 4px; }
+.ad-acchead h3 { margin: 0; font-size: 18px; font-weight: 800; }
+.ad-acchead small { font-size: 12px; color: var(--muted); }
+.ad-acc { margin: 0 20px 8px; border-radius: 20px; background: var(--white); list-style: none; overflow: hidden; }
+.ad-acc-row { display: flex; align-items: center; gap: 12px; box-sizing: border-box; width: 100%; min-height: 56px; padding: 10px 14px; border: 0; background: none; color: inherit; text-align: left; }
+.ad-acc-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ad-acc-main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
+.ad-acc-main small { font-size: 12px; color: var(--muted); }
+.ad-acc-acts { display: flex; gap: 8px; padding: 0 14px 12px; }
+.ad-acc-acts button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: var(--fog); color: var(--ink); font-size: 13px; font-weight: 700; }
+.ad-acc-acts button:disabled { opacity: .5; }
