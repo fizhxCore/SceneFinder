@@ -2,13 +2,13 @@
  "accounts": {
   "xkdramapacks": {
    "lastOk": 0,
-   "lastTry": 1795939827599,
-   "fails": 9
+   "lastTry": 1796901150591,
+   "fails": 10
   },
   "taedae.scp": {
-   "lastOk": 0,
-   "lastTry": 1795939827599,
-   "fails": 9
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
+   "fails": 0
   },
   "cdrmscp": {
    "lastOk": 1796030273094,
@@ -27,8 +27,8 @@
   },
   "luverclip": {
    "lastOk": 0,
-   "lastTry": 1795854965569,
-   "fails": 7
+   "lastTry": 1796901150591,
+   "fails": 8
   },
   "jlvrrpacks": {
    "lastOk": 0,
@@ -67,8 +67,8 @@
   },
   "jadorecs": {
    "lastOk": 0,
-   "lastTry": 1795854965569,
-   "fails": 6
+   "lastTry": 1796901150591,
+   "fails": 7
   },
   "xkactorsscps": {
    "lastOk": 1794544518565,
@@ -81,8 +81,8 @@
    "fails": 2
   },
   "oasisadiespacks": {
-   "lastOk": 1795854965569,
-   "lastTry": 1795854965569,
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
    "fails": 0
   },
   "mqclaepacks": {
@@ -106,29 +106,29 @@
    "fails": 0
   },
   "sizooo.scp": {
-   "lastOk": 1795267164581,
-   "lastTry": 1795854965569,
-   "fails": 3
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
+   "fails": 0
   },
   "kdramaslogoless": {
-   "lastOk": 1795267164581,
-   "lastTry": 1795854965569,
-   "fails": 3
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
+   "fails": 0
   },
   "parcjihoonscp": {
-   "lastOk": 1795267164581,
-   "lastTry": 1795854965569,
-   "fails": 3
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
+   "fails": 0
   },
   "_cewinascp": {
    "lastOk": 1795267164581,
-   "lastTry": 1795854965569,
-   "fails": 3
+   "lastTry": 1796901150591,
+   "fails": 4
   },
   "frivpacks": {
-   "lastOk": 1795516515513,
-   "lastTry": 1795854965569,
-   "fails": 2
+   "lastOk": 1796901150591,
+   "lastTry": 1796901150591,
+   "fails": 0
   }
  }
 }
