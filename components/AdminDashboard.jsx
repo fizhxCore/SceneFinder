@@ -3,10 +3,11 @@
 import { useEffect, useState } from "react";
 import AdminForm from "./AdminForm.jsx";
 import AdminRequests from "./AdminRequests.jsx";
+import AdminAccounts from "./AdminAccounts.jsx";
 
 const fmt = (ms) => new Date(ms).toLocaleDateString("id-ID", { day: "numeric", month: "short" });
 
-export default function AdminDashboard({ expiresAt }) {
+export default function AdminDashboard({ expiresAt, accounts = [], categories = [] }) {
   const [tab, setTab] = useState("tambah");
   const [waiting, setWaiting] = useState(0);
   const [until, setUntil] = useState("");
@@ -33,9 +34,13 @@ export default function AdminDashboard({ expiresAt }) {
         <button type="button" role="tab" className="ad-tab" aria-selected={tab === "request"} onClick={() => setTab("request")}>
           Request{waiting > 0 && <i>{waiting}</i>}
         </button>
+        <button type="button" role="tab" className="ad-tab" aria-selected={tab === "akun"} onClick={() => setTab("akun")}>
+          Akun
+        </button>
       </div>
       {tab === "tambah" && <AdminForm />}
       <AdminRequests hidden={tab !== "request"} onCount={setWaiting} />
+      <AdminAccounts hidden={tab !== "akun"} accounts={accounts} categories={categories} />
     </div>
   );
 }
