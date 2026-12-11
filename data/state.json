@@ -11,8 +11,8 @@
    "fails": 2
   },
   "cdrmscp": {
-   "lastOk": 1796904085022,
-   "lastTry": 1796904085022,
+   "lastOk": 1796950536393,
+   "lastTry": 1796950536393,
    "fails": 0
   },
   "drxmasceess": {
@@ -82,8 +82,8 @@
   },
   "oasisadiespacks": {
    "lastOk": 1796901150591,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "mqclaepacks": {
    "lastOk": 1794731684633,
@@ -107,18 +107,18 @@
   },
   "sizooo.scp": {
    "lastOk": 1796901150591,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "kdramaslogoless": {
    "lastOk": 1796901150591,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "parcjihoonscp": {
    "lastOk": 1796901150591,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "_cewinascp": {
    "lastOk": 1795267164581,
@@ -127,18 +127,18 @@
   },
   "frivpacks": {
    "lastOk": 1796901150591,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "drmasfile": {
    "lastOk": 1796903310129,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "madevixscp": {
    "lastOk": 1796903384601,
-   "lastTry": 1796950353040,
-   "fails": 1
+   "lastTry": 1796950536393,
+   "fails": 2
   },
   "yao.clips": {
    "lastOk": 1796950353040,
@@ -147,13 +147,13 @@
   },
   "flowscenesz_": {
    "lastOk": 1796903864643,
-   "lastTry": 1796903864643,
-   "fails": 0
+   "lastTry": 1796950536393,
+   "fails": 1
   },
   "seklirespc": {
    "lastOk": 1796903904769,
-   "lastTry": 1796903904769,
-   "fails": 0
+   "lastTry": 1796950536393,
+   "fails": 1
   }
  }
 }
